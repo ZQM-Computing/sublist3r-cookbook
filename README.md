@@ -27,6 +27,10 @@ A **Sublist3r cookbook** — subdomain enumeration with search-engine sources. S
 
 Practitioners who enumerate subdomains through search engines and resolvers.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
