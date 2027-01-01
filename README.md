@@ -31,6 +31,8 @@ Practitioners who enumerate subdomains through search engines and resolvers.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For the defensive operating pattern, see [Own-domain source review with Sublist3r](docs/own-domain-source-review.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
